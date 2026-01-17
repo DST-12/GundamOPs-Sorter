@@ -1,5 +1,5 @@
 const config = {
-    localStoragePrefix: "bandori",
-    title: "Bang Dream! Sorter",
-    description: "Party rank sorter for your custom list of songs."
+    localStoragePrefix: "gundam-op-sorter",
+    title: "Mobile Suit Gundam Opening Sorter",
+    description: "Sorter for all the Gundam Openings"
 };
